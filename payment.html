@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment | DreamTrip Travels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Payment Summary</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="rental.html">Rentals</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="payment">
+    <h2>Your Booking Details</h2>
+    <div id="summary"></div>
+
+    <h3>Payment Method</h3>
+    <form onsubmit="completePayment(event)">
+      <label>Card Number:</label>
+      <input type="text" required placeholder="xxxx-xxxx-xxxx-xxxx">
+
+      <label>Name on Card:</label>
+      <input type="text" required>
+
+      <label>Expiry:</label>
+      <input type="month" required>
+
+      <label>CVV:</label>
+      <input type="password" maxlength="3" required>
+
+      <button class="btn" type="submit">Pay Now</button>
+    </form>
+
+    <p id="paymentMsg"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 DreamTrip Travels | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const vehicle = localStorage.getItem("selectedVehicle") || "None";
+    const vPrice = Number(localStorage.getItem("vehiclePrice")) || 0;
+    const dest = localStorage.getItem("selectedDestination") || "None";
+    const dPrice = Number(localStorage.getItem("destinationPrice")) || 0;
+    const total = vPrice + dPrice;
+
+    document.getElementById("summary").innerHTML = `
+      <p><b>Vehicle:</b> ${vehicle} — ₹${vPrice}</p>
+      <p><b>Destination:</b> ${dest} — ₹${dPrice}</p>
+      <h3>Total: ₹${total}</h3>
+    `;
+
+    function completePayment(e) {
+      e.preventDefault();
+      document.getElementById("paymentMsg").textContent = "✅ Payment Successful! Your trip is booked.";
+      document.getElementById("paymentMsg").style.color = "green";
+      localStorage.clear();
+    }
+    // Check login before showing payment page
+i// Check login before showing payment page
+if (localStorage.getItem("isLoggedIn") !== "true") {
+  alert("⚠️ Please log in before making a payment.");
+  // Remember where the user was going
+  localStorage.setItem("redirectAfterLogin", "payment.html");
+  window.location.href = "login.html";
+}
+
+
+  </script>
+</body>
+</html>

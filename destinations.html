@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations | DreamTrip Travels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Trip Travels</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rental.html">Rentals</a></li>
+        <li><a href="destinations.html" class="active">Destinations</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">login</a></li>
+        <li><a href="#" onclick="logoutUser()">Logout</a></li>
+
+
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section class="destinations">
+  <h2>Popular Destinations</h2>
+  <div class="destination-grid">
+    <div class="card" onclick="showPackage('courtallam')">
+      <img src="https://banasri.in/wp-content/uploads/2024/07/Courtallam-Falls-Tamil-Nadu.jpg" alt="Courtallam">
+      <h3>Courtallam</h3>
+      <p>5 Days — ₹1299</p>
+    </div>
+
+    <div class="card" onclick="showPackage('kodaikanal')">
+      <img src="https://timesapplaud.com/wp-content/uploads/2024/11/Kodaikanal_result.jpg" alt="Kodaikanal">
+      <h3>Kodaikanal</h3>
+      <p>7 Days — ₹1999</p>
+    </div>
+
+    <div class="card" onclick="showPackage('srivilliputhur')">
+      <img src="https://www.silaii.com/cdn/shop/files/Srivilliputhur_Carosuel_01.jpg?v=1722402597&width=3000" alt="Srivilliputhur">
+      <h3>Srivilliputhur Temple</h3>
+      <p>1 Day — ₹1099</p>
+    </div>
+
+    <div class="card" onclick="showPackage('ooty')">
+      <img src="https://www.indiantempletour.com/wp-content/uploads/2022/08/Ooty-and-Mysore-Tour-Packages.jpg" alt="Ooty">
+      <h3>Ooty</h3>
+      <p>8 Days — ₹1399</p>
+    </div>
+  </div>
+
+  <!-- Hidden section for trip details -->
+  <div id="packageDetails" class="package-details" style="display:none;">
+    <h3 id="packageTitle"></h3>
+    <p id="packageInfo"></p>
+  
+    <div class="package-actions">
+      <button class="btn" onclick="proceedToPayment()">💳 Pay Now</button>
+      <button class="btn" onclick="closePackage()">Close</button>
+    </div>
+  </div>
+  
+    
+</section>
+
+<script src="script.js"></script>
+
+
+  <footer>
+    <p>&copy; 2025 DreamTrip Travels | All Rights Reserved</p>
+  </footer>
+  <script>
+  const selected = localStorage.getItem("selectedVehicle");
+  if (selected) {
+    const msg = document.createElement("div");
+    msg.textContent = `🚗 You selected: ${selected}`;
+    msg.style.background = "#fffae6";
+    msg.style.border = "1px solid #ffcc00";
+    msg.style.padding = "10px";
+    msg.style.margin = "20px";
+    msg.style.fontWeight = "600";
+    msg.style.textAlign = "center";
+    document.body.prepend(msg);
+    localStorage.removeItem("selectedVehicle");
+  }
+  
+</script>
+<div id="packageDetails" class="package-details" style="display:none;">
+  <h3 id="packageTitle"></h3>
+  <p id="packageInfo"></p>
+  <button class="btn" onclick="proceedToPayment()">Proceed to Payment</button>
+  <button class="btn" onclick="closePackage()">Close</button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental Vehicles | DreamTrip Travels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>DreamTrip Travels</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="rental.html" class="active">Rentals</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">login</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <section class="destinations">
+    <h2>Rental Vehicles</h2>
+    <p>Explore your destination your way! Choose from our wide range of comfortable and affordable rental vehicles.</p>
+
+    <div class="destination-grid">
+      <div class="card">
+        <img src="https://images.91wheels.com//assets/b_images/main/models/profile/profile1746427455.jpg" alt="Car">
+        <h3>Economy Car</h3>
+        <p>Starts at ₹999/day</p>
+        <button class="btn" onclick="bookVehicle('Economy Car', 999)">Book Now</button>
+      </div>
+
+      <div class="card">
+        <img src="https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwf4065a44/images/X700/XUV-700-New-Images/large/AX7L/Default_Midnight_Black_633x229.png?sw=360&sh=202" alt="SUV">
+        <h3>Luxury SUV</h3>
+        <p>Starts at ₹2499/day</p>
+        <button class="btn" onclick="bookVehicle('Luxury SUV', 2499)">Book Now</button>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR971Ffowz7MsUm9-7vcfRmWp9P2yQOmB-dag&s" alt="Van">
+        <h3>Tempo Traveller</h3>
+        <p>Starts at ₹1999/day</p>
+        <button class="btn" onclick="bookVehicle('Tempo Traveller', 1999)">Book Now</button>
+      </div>
+
+      <div class="card">
+        <img src="https://www.financialexpress.com/wp-content/uploads/2025/01/her-destini-125-launched.jpg" alt="Bike">
+        <h3>Bike</h3>
+        <p>Starts at ₹499/day</p>
+        <button class="btn" onclick="bookVehicle('Bike', 499)">Book Now</button>
+      </div>
+    </div>
+  </section>
+  
+
+
+
+  <footer>
+    <p>&copy; 2025 DreamTrip Travels | All Rights Reserved</p>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html>

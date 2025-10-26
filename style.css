@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #fdfdfd;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: #0088cc;
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a.active,
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1400') center/cover no-repeat;
+  color: white;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff9900;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px 10px;
+  background: #fafafa;
+}
+
+.feature {
+  text-align: center;
+  width: 30%;
+}
+
+.destinations {
+  padding: 40px 10px;
+  text-align: center;
+}
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.about, .contact {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+footer {
+  background: #0088cc;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+/* ---------- Login & Signup Page Styles ---------- */
+.auth-form {
+  background: #ffffff;
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.auth-form h2 {
+  margin-bottom: 20px;
+  color: #0088cc;
+}
+
+.auth-form label {
+  text-align: left;
+  font-weight: 500;
+  color: #333;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.auth-form button {
+  background-color: #ff9900;
+  color: white;
+  padding: 10px 0;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background 0.3s;
+  width: 100%;
+}
+
+.auth-form button:hover {
+  background-color: #e68a00;
+}
+
+.auth-form p {
+  margin-top: 15px;
+  color: #555;
+}
+
+.auth-form a {
+  color: #0088cc;
+  text-decoration: none;
+}
+
+.auth-form a:hover {
+  text-decoration: underline;
+}
+.package-details {
+  background: #fff7e6;
+  border: 1px solid #ffcc66;
+  padding: 20px;
+  margin: 30px auto;
+  border-radius: 10px;
+  max-width: 600px;
+  text-align: left;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.package-details h3 {
+  color: #0088cc;
+  margin-bottom: 10px;
+}
+
+.package-details p {
+  line-height: 1.8;
+  color: #444;
+}
+.payment {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff7e6;
+  border: 1px solid #ffd480;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.payment h2, .payment h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0088cc;
+}
+
+.payment form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.payment input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.package-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.package-actions .btn:first-child {
+  background-color: #28a745;
+}
+
+.package-actions .btn:first-child:hover {
+  background-color: #218838;
+}
